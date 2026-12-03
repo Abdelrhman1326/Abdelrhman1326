@@ -50,6 +50,10 @@
   <img width="12" />
   <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/C_Logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled" height="40" alt="C logo" />
   <img width="12" />
+  
+  <img src="https://icon.icepanel.io/Technology/svg/Go.svg" height="40" alt="Go logo" />
+  <img width="12" />
+  
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo" />
   <img width="12" />
   <img src="https://icon.icepanel.io/Technology/svg/Redis.svg" height="40" alt="redis logo" />
