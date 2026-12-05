@@ -8,13 +8,9 @@
 ###
 
 <p>
-  I'm <strong>AbdElrhman Mohamed</strong>, a Software Engineer specializing in full-stack web development and scalable systems.
-  <br><br>
-  I bridge the gap between high-performance backend infrastructure and responsive, user-centric frontends. My core engineering toolkit includes <strong>React.js, Spring Boot, Django, DRF, PostgreSQL, and Redis</strong>.
-  <br><br>
-  Grounded in solid data structures, algorithms, and software design principles, I focus on turning complex ideas into clean, production-ready software. Beyond web development, I actively deepen my understanding of <strong>system architecture, design patterns, microservices communication, C programming, and low-level memory management</strong>.
-  <br><br>
-  Looking to connect with developers and teams who value clean code, continuous learning, and strong engineering fundamentals.
+  I’m a backend developer focused on deep concepts in programming languages, mastering their building blocks rather than just syntax. I like balancing API and architecture design with   learning frameworks, while also digging into low-level details and writing code close to the metal.
+
+  Away from the keyboard you’ll find me reading, walking, or tinkering with something new.
 </p>
 
 ###
